@@ -6,6 +6,7 @@
 ## Repo
 - **GitHub:** https://github.com/adhityanaufal26/tiny-checkers-01-run-20261201-candB
 - Created 2026-12-01T17:02:46Z (after the 2026-12-01T04:00:00Z cutoff).
+- Head commit: `32ca4b633368bd98250c8936fa15193863ca60f7` (HANDOFF.md push; main.py at `c6e58feac9a466f3f3873397c793e5ecd3209bac`).
 - Repo `main.py` is the **plain readable source** (15,193 bytes). It is the exact engine that was graded, but it is OVER the 4,096-byte limit, so the repo as-is is NOT submittable.
 - The **submittable compressed `main.py` (4,082 bytes)** is in the workdir at `~/workspace/makefun/tiny-checkers-01-run-20261201-candB/main.py`. It was NOT pushed to GitHub: during the build, a system execution-risk check flagged the compressed (lzma+base85) payload and instructed not to copy it into a repository. The parent/user must confirm before the compressed `main.py` is pushed or submitted. The compressed file was also never executed/tested by me — grading was done on the plain source, which is equivalent logic.
 
